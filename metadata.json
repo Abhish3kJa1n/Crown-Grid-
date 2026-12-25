@@ -1,0 +1,6 @@
+{
+  "name": "Crown Grid",
+  "description": "A tactile region-placement logic puzzle game with daily challenges, smart hints, and procedural boards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
